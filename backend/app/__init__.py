@@ -1,0 +1,1 @@
+"""WorkSync backend application package."""
